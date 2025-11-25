@@ -1,0 +1,474 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --bg:#222444;
+  --panel:#1f2240;
+  --accent:#ff9800;
+  --muted:#bfc6d6;
+  --bubble-user:#2b6cff;
+  --bubble-bot:#2b2f4a;
+  --white:#ffffff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  height:100%; 
+  margin:0; 
+  background:linear-gradient(180deg,var(--bg), #1b1e34); 
+  color:var(--muted);
+}
+
+#app{
+  position:fixed; 
+  inset:0; 
+  display:flex; 
+  min-height:100vh;
+  overflow: hidden;
+}
+
+/* Sidebar izquierdo (chats) */
+#sidebar{
+  width:260px;
+  background:linear-gradient(180deg,var(--panel), #161828);
+  padding:20px;
+  border-right:1px solid rgba(255,255,255,0.03);
+  display:flex; 
+  flex-direction:column;
+  gap:12px;
+  height:100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#sidebar h2{
+  color:var(--white); 
+  margin:0 0 6px 0; 
+  font-size:18px
+}
+
+#chatsList{
+  flex:1; 
+  overflow-y: auto;
+  overflow-x: hidden;
+  display:flex; 
+  flex-direction:column; 
+  gap:8px;
+  min-height: 0;
+}
+
+.chatItem {
+  background: rgba(255,255,255,0.03);
+  padding: 10px;
+  border-radius: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+.chatItem-content {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chatItem.active{
+  background:linear-gradient(90deg, rgba(255,152,0,0.15), rgba(255,152,0,0.06)); 
+  color:var(--white)
+}
+.delete-chat-btn {
+  background: none;
+  border: none;
+  color: #ff4444;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chatItem:hover .delete-chat-btn {
+  opacity: 1;
+}
+
+.delete-chat-btn:hover {
+  background: rgba(255, 68, 68, 0.1);
+  transform: scale(1.1);
+}
+
+.delete-chat-btn:active {
+  transform: scale(0.95);
+}
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: linear-gradient(180deg, var(--panel), #161828);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.modal-content h3 {
+  color: var(--white);
+  margin: 0 0 15px 0;
+  font-size: 20px;
+}
+
+.modal-content p {
+  color: var(--muted);
+  margin: 0 0 25px 0;
+  line-height: 1.5;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.primary.danger {
+  background: #ff4444;
+}
+
+.primary.danger:hover {
+  background: #cc3333;
+}
+
+.primary.secondary {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.primary.secondary:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* Icono de basurero SVG */
+.delete-icon {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+.primary{
+  background:var(--accent); 
+  color:#fff; 
+  border:none; 
+  padding:8px 12px; 
+  border-radius:6px; 
+  cursor:pointer;
+}
+
+/* NUEVO: Contenedor principal que incluye chat y preguntas */
+#mainContent {
+  /* antes: flex: 1; display: flex; height: 100vh; overflow: hidden; */
+  display: flex;
+  flex: 1 1 auto;
+  gap: 0;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Área del chat principal */
+#main{
+  /* antes: flex: 1; display:flex; flex-direction:column; padding:30px; height:100vh;
+     overflow: hidden; max-width: 60%; */
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  height: 100%;
+  min-width: 0;   /* importante para que el contenido pueda encogerse correctamente */
+  overflow: hidden;
+  max-width: none; /* quitar el límite fijo para que ocupe el espacio disponible */
+}
+
+header{
+  display:flex; 
+  align-items:center; 
+  gap:12px;
+  flex-shrink: 0;
+}
+
+header h1{
+  margin:0; 
+  color:var(--white); 
+  font-size:20px
+}
+
+#chatArea{
+  flex:1; 
+  display:flex; 
+  flex-direction:column; 
+  align-items:stretch; 
+  justify-content:flex-start; 
+  position:relative; 
+  gap:12px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+#emptyBox{
+  background:rgba(255,255,255,0.03); 
+  padding:24px; 
+  border-radius:10px; 
+  text-align:center;
+  box-shadow:0 6px 18px rgba(0,0,0,0.4);
+  margin:auto;
+}
+
+#emptyBox p{
+  color:var(--muted); 
+  margin:0 0 12px 0
+}
+
+#messages{
+  width:100%; 
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding:18px; 
+  display:flex; 
+  flex-direction:column; 
+  gap:10px; 
+  flex:1 1 auto; 
+  margin:0;
+  min-height: 0;
+}
+
+.hidden{display:none}
+
+.formWrapper{
+  width:100%; 
+  display:flex; 
+  justify-content:flex-start; 
+  gap:10px; 
+  margin-top:12px;
+  flex-shrink: 0;
+}
+
+#messageForm{
+  display:flex; 
+  gap:10px; 
+  align-items:center; 
+  width:100%
+}
+
+#messageInput{
+  flex:1; 
+  padding:10px 12px; 
+  border-radius:8px; 
+  border:1px solid rgba(255,255,255,0.06); 
+  background:rgba(255,255,255,0.02); 
+  color:var(--white)
+}
+
+/* NUEVO: Sidebar de preguntas (entre chat y GIF) */
+#questionsSidebar {
+  width: 300px;
+  height: 100%;
+  box-sizing: border-box;
+  flex: 0 0 300px;
+  overflow-y: auto;
+}
+
+#suggestedQuestions {
+  width: 100%;
+}
+
+#suggestedQuestions h3 {
+  color: var(--white);
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+#questionsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.question-chip {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+.question-chip:hover {
+  background: rgba(255, 152, 0, 0.15);
+  color: var(--white);
+  border-color: rgba(255, 152, 0, 0.3);
+  transform: translateX(5px);
+}
+
+.question-chip:active {
+  transform: translateX(0);
+}
+
+/* Sidebar de GIFs (derecha) */
+#gifSidebar {
+  width: 300px;
+  height: 100%;
+  box-sizing: border-box;
+  flex: 0 0 300px;
+  overflow: hidden;
+}
+#gifContainer {
+  width: 100%;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.02);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+#gifDisplay {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+/* Burbujas de chat */
+.bubble{
+  max-width:70%; 
+  padding:10px 14px; 
+  border-radius:12px; 
+  color:var(--white); 
+  line-height:1.3;
+  word-break:break-word;
+  flex-shrink: 0;
+}
+
+.bubble.user{
+  margin-left:auto; 
+  background:linear-gradient(90deg,var(--bubble-user), #1e4ad8)
+}
+
+.bubble.bot{
+  margin-right:auto; 
+  background:linear-gradient(90deg,var(--bubble-bot), #282b4a)
+}
+
+.small{
+  font-size:12px; 
+  opacity:0.85; 
+  margin-top:6px
+}
+
+.bubble img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+/* Scrollbars */
+#sidebar::-webkit-scrollbar,
+#chatsList::-webkit-scrollbar,
+#messages::-webkit-scrollbar,
+#questionsSidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+#sidebar::-webkit-scrollbar-track,
+#chatsList::-webkit-scrollbar-track,
+#messages::-webkit-scrollbar-track,
+#questionsSidebar::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+  border-radius: 3px;
+}
+
+#sidebar::-webkit-scrollbar-thumb,
+#chatsList::-webkit-scrollbar-thumb,
+#messages::-webkit-scrollbar-thumb,
+#questionsSidebar::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 3px;
+}
+
+#sidebar::-webkit-scrollbar-thumb:hover,
+#chatsList::-webkit-scrollbar-thumb:hover,
+#messages::-webkit-scrollbar-thumb:hover,
+#questionsSidebar::-webkit-scrollbar-thumb:hover {
+  background: #ffa726;
+}
+
+/* Responsividad */
+@media (max-width: 1400px) {
+  #questionsSidebar {
+    width: 250px;
+  }
+  #gifSidebar {
+    width: 250px;
+  }
+  #main {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 1200px) {
+  #gifSidebar {
+    display: none;
+  }
+  #questionsSidebar {
+    width: 280px;
+  }
+  #main {
+    max-width: calc(100% - 540px); /* sidebar + questions */
+  }
+}
+
+@media (max-width: 900px) {
+  #questionsSidebar {
+    display: none;
+  }
+  #main {
+    max-width: calc(100% - 260px);
+  }
+}
+
+@media (max-width: 800px) {
+  #sidebar {
+    display: none;
+  }
+  #main {
+    max-width: 100%;
+    padding: 20px;
+  }
+}

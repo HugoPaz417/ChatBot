@@ -1,0 +1,60 @@
+[
+  {
+    "id": "1764106744139",
+    "name": "Chat 11/25/2025, 4:39:04 PM",
+    "createdAt": "2025-11-25T21:39:04.139Z",
+    "messages": [
+      {
+        "sender": "user",
+        "text": "Hola",
+        "time": "2025-11-25T21:39:07.212Z"
+      },
+      {
+        "sender": "bot",
+        "text": "¡Hola! Bienvenido al sistema de apuestas. ¿En qué puedo ayudarte hoy?",
+        "time": "2025-11-25T21:39:07.212Z",
+        "source": "training",
+        "image": "https://i.pinimg.com/736x/2f/61/38/2f6138af053a8e44932501c402f3f648.jpg"
+      },
+      {
+        "sender": "user",
+        "text": "hola",
+        "time": "2025-11-25T21:55:09.242Z"
+      },
+      {
+        "sender": "bot",
+        "text": "¡Hola! Bienvenido al sistema de apuestas. ¿En qué puedo ayudarte hoy?",
+        "time": "2025-11-25T21:55:09.242Z",
+        "source": "training",
+        "image": "https://i.pinimg.com/736x/2f/61/38/2f6138af053a8e44932501c402f3f648.jpg"
+      },
+      {
+        "sender": "user",
+        "text": "blackjack",
+        "time": "2025-11-25T21:55:13.167Z"
+      },
+      {
+        "sender": "bot",
+        "text": "Nuestro casino ofrece más de 1000 juegos incluyendo tragamonedas, blackjack, ruleta y dealers en vivo.",
+        "time": "2025-11-25T21:55:13.168Z",
+        "source": "training",
+        "image": null
+      },
+      {
+        "sender": "bot",
+        "text": "Todos nuestros juegos de casino están certificados para garantizar juego justo.",
+        "time": "2025-11-25T21:55:13.168Z",
+        "source": "training",
+        "image": null
+      },
+      {
+        "sender": "bot",
+        "text": "Puedes disfrutar de casino en vivo con dealers reales las 24 horas del día.",
+        "time": "2025-11-25T21:55:13.168Z",
+        "source": "training",
+        "image": null
+      }
+    ],
+    "customResponses": {}
+  }
+]

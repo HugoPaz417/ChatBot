@@ -1,0 +1,265 @@
+{
+  "intents": [
+    {
+      "name": "Saludos_Basicos",
+      "trainingPhrases": [
+        {"parts": [{"text": "hola"}]}, {"parts": [{"text": "buenos días"}]}, {"parts": [{"text": "buenas tardes"}]}, {"parts": [{"text": "buenas noches"}]}, {"parts": [{"text": "hey"}]}, {"parts": [{"text": "hi"}]}, {"parts": [{"text": "hello"}]}, {"parts": [{"text": "qué tal"}]}, {"parts": [{"text": "cómo estás"}]}, {"parts": [{"text": "saludos"}]}, {"parts": [{"text": "hola buenas"}]}, {"parts": [{"text": "buen día"}]}, {"parts": [{"text": "hey ahí"}]}, {"parts": [{"text": "hola amigo"}]}, {"parts": [{"text": "qué hay"}]}, {"parts": [{"text": "qué onda"}]}, {"parts": [{"text": "qué pasa"}]}, {"parts": [{"text": "hola de nuevo"}]}, {"parts": [{"text": "hola otra vez"}]}, {"parts": [{"text": "saludos cordiales"}]}
+      ],
+      "responses": [
+        {"text": "¡Hola! Bienvenido al sistema de apuestas. ¿En qué puedo ayudarte hoy?"},
+        {"text": "¡Hola! Me alegra verte por aquí. ¿Qué necesitas saber?"}
+      ]
+    },
+    {
+      "name": "Despedidas",
+      "trainingPhrases": [
+        {"parts": [{"text": "adiós"}]}, {"parts": [{"text": "chao"}]}, {"parts": [{"text": "hasta luego"}]}, {"parts": [{"text": "nos vemos"}]}, {"parts": [{"text": "hasta pronto"}]}, {"parts": [{"text": "bye"}]}, {"parts": [{"text": "me voy"}]}, {"parts": [{"text": "tengo que irme"}]}, {"parts": [{"text": "hasta mañana"}]}, {"parts": [{"text": "que descanses"}]}, {"parts": [{"text": "hasta otro momento"}]}, {"parts": [{"text": "nos vemos después"}]}, {"parts": [{"text": "chao chao"}]}, {"parts": [{"text": "adiós amigo"}]}, {"parts": [{"text": "hasta la próxima"}]}, {"parts": [{"text": "me retiro"}]}, {"parts": [{"text": "terminamos por hoy"}]}, {"parts": [{"text": "finalizamos"}]}, {"parts": [{"text": "eso es todo"}]}, {"parts": [{"text": "nada más"}]}
+      ],
+      "responses": [
+        {"text": "¡Hasta luego! Que tengas un buen día y disfrutes de tus apuestas."},
+        {"text": "¡Nos vemos pronto! ¡Que tengas suerte!"}
+      ]
+    },
+    {
+      "name": "Agradecimientos",
+      "trainingPhrases": [
+        {"parts": [{"text": "gracias"}]}, {"parts": [{"text": "muchas gracias"}]}, {"parts": [{"text": "te agradezco"}]}, {"parts": [{"text": "mil gracias"}]}, {"parts": [{"text": "agradecido"}]}, {"parts": [{"text": "thanks"}]}, {"parts": [{"text": "thank you"}]}, {"parts": [{"text": "gracias por tu ayuda"}]}, {"parts": [{"text": "te lo agradezco mucho"}]}, {"parts": [{"text": "estoy agradecido"}]}, {"parts": [{"text": "agradecimiento"}]}, {"parts": [{"text": "gracias totales"}]}, {"parts": [{"text": "inmensamente agradecido"}]}, {"parts": [{"text": "te debo una"}]}, {"parts": [{"text": "gracias por todo"}]}, {"parts": [{"text": "agradezco tu tiempo"}]}, {"parts": [{"text": "gracias por la información"}]}, {"parts": [{"text": "gracias por responder"}]}, {"parts": [{"text": "gracias por asistirme"}]}, {"parts": [{"text": "gracias por el apoyo"}]}
+      ],
+      "responses": [
+        {"text": "¡De nada! Estoy aquí para ayudarte. ¿Necesitas algo más?"},
+        {"text": "¡No hay problema! Me alegra poder ayudarte."}
+      ]
+    },
+    {
+      "name": "Consulta_Apuestas",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo hago una apuesta?"}]}, {"parts": [{"text": "Quiero hacer una apuesta"}]}, {"parts": [{"text": "¿Cómo funciona el sistema de apuestas?"}]}, {"parts": [{"text": "¿Dónde puedo apostar dinero?"}]}, {"parts": [{"text": "¿Qué deportes puedo apostar?"}]}, {"parts": [{"text": "¿Qué tipos de apuestas hay?"}]}, {"parts": [{"text": "¿Cuánto tengo que apostar?"}]}, {"parts": [{"text": "¿Puedo apostar en partidos en vivo?"}]}, {"parts": [{"text": "¿Cómo se hace una apuesta múltiple?"}]}, {"parts": [{"text": "apostar"}]}, {"parts": [{"text": "quiero apostar"}]}, {"parts": [{"text": "hacer apuesta"}]}, {"parts": [{"text": "realizar apuesta"}]}, {"parts": [{"text": "apuesta deportiva"}]}, {"parts": [{"text": "apuesta en vivo"}]}, {"parts": [{"text": "apuesta múltiple"}]}, {"parts": [{"text": "apuesta combinada"}]}, {"parts": [{"text": "apuesta simple"}]}, {"parts": [{"text": "cómo apostar"}]}, {"parts": [{"text": "guía apuestas"}]}
+      ],
+      "responses": [
+        {"text": "Para hacer una apuesta, selecciona el deporte y el evento. Luego elige el tipo de apuesta y la cantidad."},
+        {"text": "Tienes opciones como apuestas simples, combinadas y en vivo. Elige la que prefieras."},
+        {"text": "Apostar es fácil: regístrate, selecciona deporte/evento y elige tu apuesta."}
+      ]
+    },
+    {
+      "name": "Consulta_Resultados",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo quedó el partido de fútbol?"}]}, {"parts": [{"text": "resultados del partido"}]}, {"parts": [{"text": "¿Ganó el equipo que aposté?"}]}, {"parts": [{"text": "resultados en vivo"}]}, {"parts": [{"text": "¿Cómo ver el marcador?"}]}, {"parts": [{"text": "marcador del partido"}]}, {"parts": [{"text": "¿Quién ganó?"}]}, {"parts": [{"text": "resultados de hoy"}]}, {"parts": [{"text": "resultados"}]}, {"parts": [{"text": "marcadores"}]}, {"parts": [{"text": "puntuaciones"}]}, {"parts": [{"text": "ganadores"}]}, {"parts": [{"text": "resultado final"}]}, {"parts": [{"text": "marcador final"}]}, {"parts": [{"text": "resultado en vivo"}]}, {"parts": [{"text": "marcador en vivo"}]}, {"parts": [{"text": "resultado actual"}]}, {"parts": [{"text": "marcador actual"}]}, {"parts": [{"text": "estado del partido"}]}, {"parts": [{"text": "cómo va el partido"}]}
+      ],
+      "responses": [
+        {"text": "Puedes revisar los resultados en tiempo real en la sección de 'Resultados en Vivo'."},
+        {"text": "Los resultados más recientes están en la página de resultados en vivo."},
+        {"text": "Todos los resultados se actualizan en tiempo real en nuestra plataforma."}
+      ]
+    },
+    {
+      "name": "Consulta_Promociones",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Tienes promociones o bonos?"}]}, {"parts": [{"text": "¿Cómo obtener un bono?"}]}, {"parts": [{"text": "promociones de bienvenida"}]}, {"parts": [{"text": "promociones actuales"}]}, {"parts": [{"text": "¿Hay oferta especial?"}]}, {"parts": [{"text": "bono por primera apuesta"}]}, {"parts": [{"text": "promociones en vivo"}]}, {"parts": [{"text": "promociones"}]}, {"parts": [{"text": "bonos"}]}, {"parts": [{"text": "ofertas"}]}, {"parts": [{"text": "descuentos"}]}, {"parts": [{"text": "beneficios"}]}, {"parts": [{"text": "regalos"}]}, {"parts": [{"text": "premios"}]}, {"parts": [{"text": "recompensas"}]}, {"parts": [{"text": "bono de bienvenida"}]}, {"parts": [{"text": "apuesta gratis"}]}, {"parts": [{"text": "free bets"}]}, {"parts": [{"text": "cashback"}]}, {"parts": [{"text": "programa fidelidad"}]}
+      ],
+      "responses": [
+        {"text": "Tenemos varias promociones activas, incluyendo bono de bienvenida y ofertas especiales."},
+        {"text": "Revisa las promociones actuales en la sección 'Promociones' del sitio."},
+        {"text": "Ofrecemos bonos para nuevos usuarios y promociones en eventos seleccionados."}
+      ]
+    },
+    {
+      "name": "Registro_Cuenta",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo me registro?"}]}, {"parts": [{"text": "crear una cuenta"}]}, {"parts": [{"text": "registro nuevo usuario"}]}, {"parts": [{"text": "¿Qué necesito para registrarme?"}]}, {"parts": [{"text": "requisitos para cuenta"}]}, {"parts": [{"text": "¿Es gratuito el registro?"}]}, {"parts": [{"text": "verificación identidad"}]}, {"parts": [{"text": "documentos para registro"}]}, {"parts": [{"text": "proceso registro paso a paso"}]}, {"parts": [{"text": "registro desde móvil"}]}, {"parts": [{"text": "registro"}]}, {"parts": [{"text": "registrarse"}]}, {"parts": [{"text": "crear cuenta"}]}, {"parts": [{"text": "abrir cuenta"}]}, {"parts": [{"text": "nueva cuenta"}]}, {"parts": [{"text": "usuario nuevo"}]}, {"parts": [{"text": "miembro nuevo"}]}, {"parts": [{"text": "cliente nuevo"}]}, {"parts": [{"text": "afiliado nuevo"}]}, {"parts": [{"text": "socio nuevo"}]}
+      ],
+      "responses": [
+        {"text": "El registro es simple: ve a la página principal, haz clic en 'Registrarse', completa tus datos y verifica tu email."},
+        {"text": "Para registrarte necesitas ser mayor de edad, tener documento de identificación y email activo."},
+        {"text": "El proceso de registro toma 5 minutos y es completamente gratuito."}
+      ]
+    },
+    {
+      "name": "Inicio_Sesion",
+      "trainingPhrases": [
+        {"parts": [{"text": "No puedo iniciar sesión"}]}, {"parts": [{"text": "Olvidé mi contraseña"}]}, {"parts": [{"text": "recuperar cuenta"}]}, {"parts": [{"text": "usuario bloqueado"}]}, {"parts": [{"text": "error al iniciar sesión"}]}, {"parts": [{"text": "cuenta suspendida"}]}, {"parts": [{"text": "cambiar contraseña"}]}, {"parts": [{"text": "no recuerdo mi usuario"}]}, {"parts": [{"text": "iniciar sesión con redes"}]}, {"parts": [{"text": "autenticación dos factores"}]}, {"parts": [{"text": "iniciar sesión"}]}, {"parts": [{"text": "login"}]}, {"parts": [{"text": "acceder"}]}, {"parts": [{"text": "entrar"}]}, {"parts": [{"text": "ingresar"}]}, {"parts": [{"text": "conectarse"}]}, {"parts": [{"text": "problemas login"}]}, {"parts": [{"text": "error contraseña"}]}, {"parts": [{"text": "cuenta bloqueada"}]}, {"parts": [{"text": "restablecer cuenta"}]}
+      ],
+      "responses": [
+        {"text": "Si no puedes iniciar sesión, usa '¿Olvidaste tu contraseña?' o contacta a soporte."},
+        {"text": "Para recuperar tu cuenta, necesitamos verificar tu identidad. Contacta a soporte."},
+        {"text": "Si tu cuenta está bloqueada, espera 30 minutos o contacta a servicio al cliente."}
+      ]
+    },
+    {
+      "name": "Depositos_Fondos",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo depositar dinero?"}]}, {"parts": [{"text": "métodos de pago aceptados"}]}, {"parts": [{"text": "depósito mínimo"}]}, {"parts": [{"text": "depósito con tarjeta"}]}, {"parts": [{"text": "transferencia bancaria"}]}, {"parts": [{"text": "PayPal como método"}]}, {"parts": [{"text": "criptomonedas aceptadas"}]}, {"parts": [{"text": "tiempo procesamiento depósitos"}]}, {"parts": [{"text": "depósito rechazado"}]}, {"parts": [{"text": "límites de depósito"}]}, {"parts": [{"text": "depósito"}]}, {"parts": [{"text": "depositar"}]}, {"parts": [{"text": "ingresar dinero"}]}, {"parts": [{"text": "agregar fondos"}]}, {"parts": [{"text": "cargar saldo"}]}, {"parts": [{"text": "recargar cuenta"}]}, {"parts": [{"text": "añadir dinero"}]}, {"parts": [{"text": "métodos pago"}]}, {"parts": [{"text": "formas pago"}]}, {"parts": [{"text": "pagos aceptados"}]}
+      ],
+      "responses": [
+        {"text": "Aceptamos depósitos por tarjeta, transferencia bancaria, PayPal y criptomonedas. Mínimo $10."},
+        {"text": "Depósitos con tarjeta son instantáneos, transferencias toman 1-3 horas hábiles."},
+        {"text": "Puedes ver todos los métodos de pago en la sección 'Depositar' de tu cuenta."}
+      ]
+    },
+    {
+      "name": "Retiros_Fondos",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo retirar mis ganancias?"}]}, {"parts": [{"text": "tiempo procesamiento retiros"}]}, {"parts": [{"text": "retiro mínimo"}]}, {"parts": [{"text": "comisiones por retiro"}]}, {"parts": [{"text": "retiro rechazado"}]}, {"parts": [{"text": "verificar retiro"}]}, {"parts": [{"text": "límites de retiro"}]}, {"parts": [{"text": "retiro a cuenta bancaria"}]}, {"parts": [{"text": "retiro a PayPal"}]}, {"parts": [{"text": "retiro en criptomonedas"}]}, {"parts": [{"text": "retiro"}]}, {"parts": [{"text": "retirar"}]}, {"parts": [{"text": "sacar dinero"}]}, {"parts": [{"text": "extraer fondos"}]}, {"parts": [{"text": "quitar saldo"}]}, {"parts": [{"text": "ganancias"}]}, {"parts": [{"text": "dinero ganado"}]}, {"parts": [{"text": "fondos ganados"}]}, {"parts": [{"text": "cobrar premio"}]}, {"parts": [{"text": "cobrar ganancias"}]}
+      ],
+      "responses": [
+        {"text": "Los retiros se procesan en 24-48 horas hábiles. Retiro mínimo es $20."},
+        {"text": "Para retiros superiores a $1000, necesitamos verificación adicional por seguridad."},
+        {"text": "Puedes hacer seguimiento de tu retiro en 'Transacciones' de tu cuenta."}
+      ]
+    },
+    {
+      "name": "Problemas_Tecnicos",
+      "trainingPhrases": [
+        {"parts": [{"text": "La página no carga"}]}, {"parts": [{"text": "Error 404"}]}, {"parts": [{"text": "problemas con la app móvil"}]}, {"parts": [{"text": "página lenta"}]}, {"parts": [{"text": "error de conexión"}]}, {"parts": [{"text": "problemas de video en vivo"}]}, {"parts": [{"text": "chat no funciona"}]}, {"parts": [{"text": "botones no responden"}]}, {"parts": [{"text": "problemas con actualización"}]}, {"parts": [{"text": "error en apuesta"}]}, {"parts": [{"text": "problemas técnicos"}]}, {"parts": [{"text": "fallos"}]}, {"parts": [{"text": "errores"}]}, {"parts": [{"text": "averías"}]}, {"parts": [{"text": "defectos"}]}, {"parts": [{"text": "sistema caído"}]}, {"parts": [{"text": "plataforma no funciona"}]}, {"parts": [{"text": "app no carga"}]}, {"parts": [{"text": "sitio web caído"}]}, {"parts": [{"text": "problemas servidor"}]}
+      ],
+      "responses": [
+        {"text": "Estamos experimentando problemas técnicos. Intenta actualizar la página o usar otro navegador."},
+        {"text": "Nuestro equipo técnico está trabajando para resolver los inconvenientes. Gracias por tu paciencia."},
+        {"text": "Si el problema persiste, contacta a soporte técnico con detalles del error."}
+      ]
+    },
+    {
+      "name": "Soporte_Cliente",
+      "trainingPhrases": [
+        {"parts": [{"text": "contactar servicio al cliente"}]}, {"parts": [{"text": "soporte por chat"}]}, {"parts": [{"text": "teléfono de soporte"}]}, {"parts": [{"text": "email de contacto"}]}, {"parts": [{"text": "horarios de soporte"}]}, {"parts": [{"text": "soporte en español"}]}, {"parts": [{"text": "tiempo respuesta soporte"}]}, {"parts": [{"text": "soporte urgente"}]}, {"parts": [{"text": "queja o reclamo"}]}, {"parts": [{"text": "sugerencias"}]}, {"parts": [{"text": "soporte"}]}, {"parts": [{"text": "cliente"}]}, {"parts": [{"text": "servicio"}]}, {"parts": [{"text": "atención"}]}, {"parts": [{"text": "ayuda"}]}, {"parts": [{"text": "asistencia"}]}, {"parts": [{"text": "apoyo"}]}, {"parts": [{"text": "contactar ayuda"}]}, {"parts": [{"text": "hablar con alguien"}]}, {"parts": [{"text": "soporte humano"}]}
+      ],
+      "responses": [
+        {"text": "Nuestro soporte está disponible 24/7 por chat en vivo, email y teléfono."},
+        {"text": "Tiempo promedio de respuesta: chat 2 minutos, email 4 horas, teléfono inmediato."},
+        {"text": "Para problemas urgentes, usa nuestro chat en vivo disponible en la esquina inferior derecha."}
+      ]
+    },
+    {
+      "name": "App_Movil",
+      "trainingPhrases": [
+        {"parts": [{"text": "descargar app móvil"}]}, {"parts": [{"text": "app para iOS"}]}, {"parts": [{"text": "app para Android"}]}, {"parts": [{"text": "problemas con la app"}]}, {"parts": [{"text": "actualizar app"}]}, {"parts": [{"text": "app no disponible en mi país"}]}, {"parts": [{"text": "notificaciones push"}]}, {"parts": [{"text": "app vs navegador"}]}, {"parts": [{"text": "características de la app"}]}, {"parts": [{"text": "requisitos del dispositivo"}]}, {"parts": [{"text": "app"}]}, {"parts": [{"text": "móvil"}]}, {"parts": [{"text": "celular"}]}, {"parts": [{"text": "teléfono"}]}, {"parts": [{"text": "smartphone"}]}, {"parts": [{"text": "tablet"}]}, {"parts": [{"text": "dispositivo"}]}, {"parts": [{"text": "iOS"}]}, {"parts": [{"text": "Android"}]}, {"parts": [{"text": "descargar aplicación"}]}
+      ],
+      "responses": [
+        {"text": "Puedes descargar nuestra app desde App Store (iOS) o Google Play (Android)."},
+        {"text": "La app móvil ofrece todas las funciones del sitio web más notificaciones push."},
+        {"text": "Si tienes problemas con la app, intenta actualizarla o reinstalarla desde la tienda oficial."}
+      ]
+    },
+    {
+      "name": "Seguridad_Privacidad",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Es seguro este sitio?"}]}, {"parts": [{"text": "protección de datos"}]}, {"parts": [{"text": "política de privacidad"}]}, {"parts": [{"text": "seguridad de transacciones"}]}, {"parts": [{"text": "encriptación de datos"}]}, {"parts": [{"text": "cuenta hackeada"}]}, {"parts": [{"text": "actividad sospechosa en cuenta"}]}, {"parts": [{"text": "cambiar pregunta seguridad"}]}, {"parts": [{"text": "verificación en dos pasos"}]}, {"parts": [{"text": "cerrar sesión todos dispositivos"}]}, {"parts": [{"text": "seguridad"}]}, {"parts": [{"text": "privacidad"}]}, {"parts": [{"text": "protección"}]}, {"parts": [{"text": "datos personales"}]}, {"parts": [{"text": "información personal"}]}, {"parts": [{"text": "cuenta segura"}]}, {"parts": [{"text": "transacciones seguras"}]}, {"parts": [{"text": "pagos seguros"}]}, {"parts": [{"text": "protección cuenta"}]}, {"parts": [{"text": "seguridad plataforma"}]}
+      ],
+      "responses": [
+        {"text": "Utilizamos encriptación SSL de 256-bit y cumplimos con regulaciones de protección de datos."},
+        {"text": "Tu seguridad es nuestra prioridad. Contamos con verificación en dos pasos y monitoreo de fraudes."},
+        {"text": "Puedes revisar nuestra política de privacidad completa en el footer del sitio web."}
+      ]
+    },
+    {
+      "name": "Apuestas_Deportivas",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Cómo apostar en fútbol?"}]}, {"parts": [{"text": "apuestas de baloncesto"}]}, {"parts": [{"text": "apuestas de tenis"}]}, {"parts": [{"text": "deportes electrónicos"}]}, {"parts": [{"text": "apuestas de béisbol"}]}, {"parts": [{"text": "apuestas de hockey"}]}, {"parts": [{"text": "apuestas de automovilismo"}]}, {"parts": [{"text": "apuestas de boxeo"}]}, {"parts": [{"text": "apuestas de MMA"}]}, {"parts": [{"text": "apuestas de golf"}]}, {"parts": [{"text": "apuestas deportivas"}]}, {"parts": [{"text": "deportes"}]}, {"parts": [{"text": "fútbol"}]}, {"parts": [{"text": "baloncesto"}]}, {"parts": [{"text": "tenis"}]}, {"parts": [{"text": "béisbol"}]}, {"parts": [{"text": "hockey"}]}, {"parts": [{"text": "automovilismo"}]}, {"parts": [{"text": "boxeo"}]}, {"parts": [{"text": "MMA"}]}
+      ],
+      "responses": [
+        {"text": "Ofrecemos apuestas en más de 30 deportes con mercados variados y cuotas competitivas."},
+        {"text": "Para cada deporte tenemos apuestas pre-partido y en vivo. Cuotas en tiempo real."},
+        {"text": "Puedes apostar en deportes tradicionales y electrónicos. Revisa la sección de deportes."}
+      ]
+    },
+    {
+      "name": "Apuestas_Casino",
+      "trainingPhrases": [
+        {"parts": [{"text": "juegos de casino disponibles"}]}, {"parts": [{"text": "tragamonedas"}]}, {"parts": [{"text": "blackjack en vivo"}]}, {"parts": [{"text": "ruleta"}]}, {"parts": [{"text": "póker"}]}, {"parts": [{"text": "baccarat"}]}, {"parts": [{"text": "juegos de mesa"}]}, {"parts": [{"text": "jackpots progresivos"}]}, {"parts": [{"text": "casino en vivo"}]}, {"parts": [{"text": "dealers en vivo"}]}, {"parts": [{"text": "casino"}]}, {"parts": [{"text": "tragamonedas"}]}, {"parts": [{"text": "blackjack"}]}, {"parts": [{"text": "ruleta"}]}, {"parts": [{"text": "póker"}]}, {"parts": [{"text": "baccarat"}]}, {"parts": [{"text": "juegos mesa"}]}, {"parts": [{"text": "jackpots"}]}, {"parts": [{"text": "juegos casino"}]}, {"parts": [{"text": "juegos azar"}]}
+      ],
+      "responses": [
+        {"text": "Nuestro casino ofrece más de 1000 juegos incluyendo tragamonedas, blackjack, ruleta y dealers en vivo."},
+        {"text": "Todos nuestros juegos de casino están certificados para garantizar juego justo."},
+        {"text": "Puedes disfrutar de casino en vivo con dealers reales las 24 horas del día."}
+      ]
+    },
+    {
+      "name": "Consulta_Horarios",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿A qué hora cierran las apuestas?"}]}, {"parts": [{"text": "¿Hasta qué hora puedo apostar?"}]}, {"parts": [{"text": "horarios apuestas en vivo"}]}, {"parts": [{"text": "¿Puedo apostar después que empiece el partido?"}]}, {"parts": [{"text": "¿Hay límite de tiempo para apostar?"}]}, {"parts": [{"text": "horarios"}]}, {"parts": [{"text": "horas"}]}, {"parts": [{"text": "tiempos"}]}, {"parts": [{"text": "cuándo apostar"}]}, {"parts": [{"text": "hasta cuándo apostar"}]}, {"parts": [{"text": "cierre apuestas"}]}, {"parts": [{"text": "abierto ahora"}]}, {"parts": [{"text": "funcionamiento"}]}, {"parts": [{"text": "operativo"}]}, {"parts": [{"text": "disponible"}]}, {"parts": [{"text": "cuándo funciona"}]}, {"parts": [{"text": "horario atención"}]}, {"parts": [{"text": "horario servicio"}]}, {"parts": [{"text": "días funcionamiento"}]}, {"parts": [{"text": "horario plataforma"}]}
+      ],
+      "responses": [
+        {"text": "Las apuestas están abiertas todo el día, pero algunos eventos tienen límites antes de su inicio."},
+        {"text": "Puedes apostar en cualquier momento, pero algunas apuestas cierran antes del evento."},
+        {"text": "Revisa los horarios de cada evento, ya que varían según el tipo."}
+      ]
+    },
+    {
+      "name": "Responsabilidad_Juego",
+      "trainingPhrases": [
+        {"parts": [{"text": "juego responsable"}]}, {"parts": [{"text": "límites de depósito"}]}, {"parts": [{"text": "autocontrol"}]}, {"parts": [{"text": "autoexclusión"}]}, {"parts": [{"text": "límites de tiempo"}]}, {"parts": [{"text": "límites de pérdida"}]}, {"parts": [{"text": "bloquear cuenta temporalmente"}]}, {"parts": [{"text": "ayuda para ludopatía"}]}, {"parts": [{"text": "recursos de ayuda"}]}, {"parts": [{"text": "control parental"}]}, {"parts": [{"text": "responsabilidad"}]}, {"parts": [{"text": "juego"}]}, {"parts": [{"text": "control"}]}, {"parts": [{"text": "límites"}]}, {"parts": [{"text": "autocontrol"}]}, {"parts": [{"text": "autoexclusión"}]}, {"parts": [{"text": "tiempo"}]}, {"parts": [{"text": "pérdida"}]}, {"parts": [{"text": "bloquear"}]}, {"parts": [{"text": "ayuda"}]}
+      ],
+      "responses": [
+        {"text": "Promovemos el juego responsable. Puedes establecer límites de depósito, pérdida y tiempo."},
+        {"text": "Si necesitas ayuda con control de juego, contacta a líneas de ayuda especializadas."},
+        {"text": "Ofrecemos herramientas de autocontrol como autoexclusión temporal o permanente."}
+      ]
+    },
+    {
+      "name": "Problemas_Legales",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Es legal en mi país?"}]}, {"parts": [{"text": "restricciones por ubicación"}]}, {"parts": [{"text": "países bloqueados"}]}, {"parts": [{"text": "licencias de operación"}]}, {"parts": [{"text": "regulaciones internacionales"}]}, {"parts": [{"text": "impuestos sobre ganancias"}]}, {"parts": [{"text": "términos y condiciones"}]}, {"parts": [{"text": "políticas de uso"}]}, {"parts": [{"text": "reclamos legales"}]}, {"parts": [{"text": "legales"}]}, {"parts": [{"text": "leyes"}]}, {"parts": [{"text": "regulaciones"}]}, {"parts": [{"text": "normativas"}]}, {"parts": [{"text": "legalidad"}]}, {"parts": [{"text": "país"}]}, {"parts": [{"text": "ubicación"}]}, {"parts": [{"text": "restricciones"}]}, {"parts": [{"text": "bloqueado"}]}, {"parts": [{"text": "licencia"}]}, {"parts": [{"text": "operación"}]}
+      ],
+      "responses": [
+        {"text": "Operamos con licencia internacional y cumplimos regulaciones en países permitidos."},
+        {"text": "Consulta nuestros términos y condiciones para información sobre legalidad en tu ubicación."},
+        {"text": "Para consultas legales específicas, contacta a nuestro departamento legal."}
+      ]
+    },
+    {
+      "name": "Transmisiones_En_Vivo",
+      "trainingPhrases": [
+        {"parts": [{"text": "ver partidos en vivo"}]}, {"parts": [{"text": "transmisiones deportivas"}]}, {"parts": [{"text": "streaming de eventos"}]}, {"parts": [{"text": "calidad de video"}]}, {"parts": [{"text": "retraso en transmisión"}]}, {"parts": [{"text": "transmisión no disponible"}]}, {"parts": [{"text": "eventos con streaming"}]}, {"parts": [{"text": "requisitos para ver transmisiones"}]}, {"parts": [{"text": "transmisiones gratuitas"}]}, {"parts": [{"text": "problemas de audio"}]}, {"parts": [{"text": "transmisiones"}]}, {"parts": [{"text": "en vivo"}]}, {"parts": [{"text": "streaming"}]}, {"parts": [{"text": "video"}]}, {"parts": [{"text": "audio"}]}, {"parts": [{"text": "calidad"}]}, {"parts": [{"text": "retraso"}]}, {"parts": [{"text": "disponible"}]}, {"parts": [{"text": "eventos"}]}, {"parts": [{"text": "requisitos"}]}
+      ],
+      "responses": [
+        {"text": "Ofrecemos transmisiones en vivo de miles de eventos deportivos. Necesitas saldo o haber apostado."},
+        {"text": "Transmisiones en calidad HD con retraso mínimo. Requieren conexión estable de internet."},
+        {"text": "Puedes ver la lista de eventos con transmisión en la sección 'En Vivo'."}
+      ]
+    },
+    {
+      "name": "Estadisticas_Informacion",
+      "trainingPhrases": [
+        {"parts": [{"text": "estadísticas de equipos"}]}, {"parts": [{"text": "historial de enfrentamientos"}]}, {"parts": [{"text": "lesiones de jugadores"}]}, {"parts": [{"text": "pronósticos expertos"}]}, {"parts": [{"text": "análisis de partidos"}]}, {"parts": [{"text": "información de equipos"}]}, {"parts": [{"text": "clasificaciones"}]}, {"parts": [{"text": "resultados históricos"}]}, {"parts": [{"text": "tendencias de apuestas"}]}, {"parts": [{"text": "cuotas comparativas"}]}, {"parts": [{"text": "estadísticas"}]}, {"parts": [{"text": "información"}]}, {"parts": [{"text": "datos"}]}, {"parts": [{"text": "números"}]}, {"parts": [{"text": "cifras"}]}, {"parts": [{"text": "indicadores"}]}, {"parts": [{"text": "métricas"}]}, {"parts": [{"text": "análisis"}]}, {"parts": [{"text": "estudio"}]}, {"parts": [{"text": "investigación"}]}
+      ],
+      "responses": [
+        {"text": "Proporcionamos estadísticas detalladas de equipos, jugadores y historial de enfrentamientos."},
+        {"text": "Nuestras herramientas incluyen tendencias, cuotas comparativas y pronósticos basados en datos."},
+        {"text": "Toda la información estadística se actualiza en tiempo real para mejores decisiones."}
+      ]
+    },
+    {
+      "name": "Cuentas_VIP",
+      "trainingPhrases": [
+        {"parts": [{"text": "programa VIP"}]}, {"parts": [{"text": "beneficios VIP"}]}, {"parts": [{"text": "cómo ser VIP"}]}, {"parts": [{"text": "requisitos para VIP"}]}, {"parts": [{"text": "gestor personal"}]}, {"parts": [{"text": "bonos exclusivos VIP"}]}, {"parts": [{"text": "retiros prioritarios"}]}, {"parts": [{"text": "eventos exclusivos"}]}, {"parts": [{"text": "regalos VIP"}]}, {"parts": [{"text": "mejores cuotas"}]}, {"parts": [{"text": "VIP"}]}, {"parts": [{"text": "programa"}]}, {"parts": [{"text": "beneficios"}]}, {"parts": [{"text": "cómo"}]}, {"parts": [{"text": "ser"}]}, {"parts": [{"text": "requisitos"}]}, {"parts": [{"text": "gestor"}]}, {"parts": [{"text": "personal"}]}, {"parts": [{"text": "bonos"}]}, {"parts": [{"text": "exclusivos"}]}
+      ],
+      "responses": [
+        {"text": "Nuestro programa VIP ofrece beneficios como gestor personal, retiros prioritarios y bonos especiales."},
+        {"text": "Para calificar al programa VIP necesitas volumen de apuesta consistente."},
+        {"text": "Miembros VIP disfrutan de cashback mejorado, soporte dedicado y eventos exclusivos."}
+      ]
+    },
+    {
+      "name": "Preguntas_Generales",
+      "trainingPhrases": [
+        {"parts": [{"text": "cómo funciona"}]}, {"parts": [{"text": "guía para principiantes"}]}, {"parts": [{"text": "preguntas comunes"}]}, {"parts": [{"text": "ayuda general"}]}, {"parts": [{"text": "no sé por dónde empezar"}]}, {"parts": [{"text": "tutorial básico"}]}, {"parts": [{"text": "consejos para nuevos"}]}, {"parts": [{"text": "qué necesito saber"}]}, {"parts": [{"text": "información básica"}]}, {"parts": [{"text": "primeros pasos"}]}, {"parts": [{"text": "preguntas"}]}, {"parts": [{"text": "generales"}]}, {"parts": [{"text": "cómo"}]}, {"parts": [{"text": "funciona"}]}, {"parts": [{"text": "guía"}]}, {"parts": [{"text": "principiantes"}]}, {"parts": [{"text": "comunes"}]}, {"parts": [{"text": "ayuda"}]}, {"parts": [{"text": "general"}]}, {"parts": [{"text": "empezar"}]}
+      ],
+      "responses": [
+        {"text": "Te recomendamos comenzar con nuestra guía para principiantes y tutoriales en video."},
+        {"text": "Para empezar: regístrate, verifica tu cuenta, haz tu primer depósito y comienza con apuestas pequeñas."},
+        {"text": "Tenemos recursos completos para nuevos usuarios incluyendo glosario y consejos de expertos."}
+      ]
+    },
+    {
+      "name": "Servicios_Productos",
+      "trainingPhrases": [
+        {"parts": [{"text": "¿Qué servicios ofrecen?"}]}, {"parts": [{"text": "¿Qué productos tienen?"}]}, {"parts": [{"text": "lista de servicios"}]}, {"parts": [{"text": "catálogo de productos"}]}, {"parts": [{"text": "servicios premium"}]}, {"parts": [{"text": "servicios gratuitos"}]}, {"parts": [{"text": "servicios apuestas deportivas"}]}, {"parts": [{"text": "servicios casino en vivo"}]}, {"parts": [{"text": "servicios poker"}]}, {"parts": [{"text": "servicios esports"}]}, {"parts": [{"text": "servicios"}]}, {"parts": [{"text": "productos"}]}, {"parts": [{"text": "lista"}]}, {"parts": [{"text": "catálogo"}]}, {"parts": [{"text": "premium"}]}, {"parts": [{"text": "gratuitos"}]}, {"parts": [{"text": "deportivas"}]}, {"parts": [{"text": "casino"}]}, {"parts": [{"text": "poker"}]}, {"parts": [{"text": "esports"}]}
+      ],
+      "responses": [
+        {"text": "Ofrecemos servicios como apuestas deportivas, casino en vivo, poker, esports y streaming en vivo."},
+        {"text": "Nuestros servicios incluyen desde apuestas tradicionales hasta productos innovadores."},
+        {"text": "Proveemos servicios completos de gaming con múltiples métodos de pago y seguridad avanzada."}
+      ]
+    }
+  ]
+}

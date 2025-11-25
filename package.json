@@ -1,0 +1,23 @@
+{
+  "name": "chatbot-apuestas",
+  "version": "1.0.0",
+  "description": "Chatbot para sistema de apuestas deportivas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [
+    "chatbot",
+    "apuestas",
+    "deportes"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
